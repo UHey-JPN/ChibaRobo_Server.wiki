@@ -1,1 +1,1 @@
-このシステムのWikiは[こちら|https://github.com/UHey-JPN/show_tour-Reference/wiki]をご覧ください。
+このシステムのWikiは[こちら](https://github.com/UHey-JPN/show_tour-Reference/wiki)をご覧ください。
